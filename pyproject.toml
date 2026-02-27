@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prediction-market-rl-agent"
+version = "0.1.0"
+description = "RL trading agent for prediction markets using Gymnasium + Stable Baselines3"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "gymnasium>=0.29",
+  "stable-baselines3>=2.3",
+  "torch>=2.2",
+]
+
+[project.scripts]
+pm-rl-agent = "pm_rl_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pm_rl_agent*"]

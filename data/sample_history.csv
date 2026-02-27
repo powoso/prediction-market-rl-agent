@@ -1,0 +1,5 @@
+timestamp,venue,market_id,yes_bid,yes_ask,no_bid,no_ask,yes_bid_size,yes_ask_size,no_bid_size,no_ask_size
+2026-01-03T00:00:00Z,polymarket,SAMPLE,0.47,0.48,0.48,0.49,100,100,100,100
+2026-01-03T00:00:01Z,polymarket,SAMPLE,0.48,0.485,0.49,0.50,100,100,100,100
+2026-01-03T00:00:02Z,kalshi,SAMPLE2,0.52,0.53,0.50,0.51,60,60,60,60
+2026-01-03T00:00:03Z,kalshi,SAMPLE2,0.54,0.55,0.49,0.50,60,60,60,60
